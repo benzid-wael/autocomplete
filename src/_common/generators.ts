@@ -64,7 +64,7 @@ export function filepaths(options: FilepathsOptions): Fig.Generator {
         const [_, ...extensions] = name.split(".");
         if (extensions.length >= 1) {
           let stackedExtensions = "";
-          for (let i = 0; i < extensions.length; i++) {
+          for (let i = extensions.length; i >= 0; i--) {
             stackedExtensions = extensions[i] + stackedExtensions;
             if (extensionsSet.has(stackedExtensions)) {
               return true;
