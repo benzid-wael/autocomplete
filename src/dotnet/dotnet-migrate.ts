@@ -9,7 +9,7 @@ const completionSpec: Fig.Spec = {
     isOptional: true,
     generators: filepaths({
       extensions: ["sln"],
-      matches: /(project\.json)|(global\.json)/g,
+      equals: ["project.json", "global.json"],
     }),
   },
   options: [

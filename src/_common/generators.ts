@@ -63,13 +63,17 @@ export function filepaths(options: FilepathsOptions): Fig.Generator {
         // handle extensions
         const [_, ...extensions] = name.split(".");
         if (extensions.length >= 1) {
-          let stackedExtensions = "";
-          for (let i = extensions.length; i >= 0; i--) {
-            stackedExtensions = extensions[i] + stackedExtensions;
+          let i = extensions.length - 1;
+          let stackedExtensions = extensions[i];
+          do {
             if (extensionsSet.has(stackedExtensions)) {
               return true;
             }
-          }
+            i--;
+            // `i` may become -1 which is not a valid index, but the extensionSet check at the beginning is not run in that case,
+            // so the wrong extension is not evaluated
+            stackedExtensions = [extensions[i], stackedExtensions].join(".");
+          } while (i >= 0);
         }
         return false;
       });
