@@ -3,7 +3,6 @@ import { filepaths } from "./_common/generators";
 const POD_ICON =
   "https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_ruby.svg";
 const podSpecAndFoldersGenerator = filepaths({
-  suggestFolders: "always",
   extensions: ["podspec"],
   editFileSuggestions: { icon: POD_ICON },
 });

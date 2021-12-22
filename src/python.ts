@@ -20,7 +20,6 @@ const completionSpec: Fig.Spec = {
     name: "python script",
     isScript: true,
     generators: filepaths({
-      suggestFolders: "always",
       extensions: ["py"],
       editFileSuggestions: { priority: 76 },
     }),

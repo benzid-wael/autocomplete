@@ -43,7 +43,6 @@ const completionSpec: Fig.Spec = {
       args: {
         name: "system image",
         generators: filepaths({
-          suggestFolders: "always",
           extensions: ["dylib", "so", "dll"],
           editFileSuggestions: { priority: 76 },
         }),
@@ -107,7 +106,6 @@ const completionSpec: Fig.Spec = {
       args: {
         name: "julia script",
         generators: filepaths({
-          suggestFolders: "always",
           extensions: ["jl"],
           editFileSuggestions: { priority: 76 },
         }),
@@ -339,7 +337,6 @@ const completionSpec: Fig.Spec = {
     isScript: true,
     isOptional: true,
     generators: filepaths({
-      suggestFolders: "always",
       extensions: ["jl"],
       editFileSuggestions: { priority: 76 },
     }),

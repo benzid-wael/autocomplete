@@ -7,7 +7,6 @@ const completionSpec: Fig.Spec = {
     name: "node script",
     isScript: true,
     generators: filepaths({
-      suggestFolders: "always",
       extensions: ["mjs", "js"],
       editFileSuggestions: { priority: 76 },
     }),

@@ -122,7 +122,6 @@ const subcommands: Fig.Subcommand[] = [
         args: {
           name: "input",
           generators: filepaths({
-            suggestFolders: "always",
             extensions: ["shortcut"],
           }),
         },

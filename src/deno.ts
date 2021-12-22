@@ -37,7 +37,6 @@ function generatePreferredFilepaths(init: {
 const generateRunnableFiles = filepaths({
   matches: /\.(m?(j|t)sx?)$/i,
   editFileSuggestions: { priority: 75 },
-  suggestFolders: "always",
 });
 
 type VersionsJSON = {
@@ -392,7 +391,6 @@ const denoTest: Fig.Subcommand = {
     generators: filepaths({
       matches: /(\.|_)?test\.(m?(j|t)sx?)$/,
       editFileSuggestions: { priority: 75 },
-      suggestFolders: "always",
     }),
   },
   options: [
@@ -488,7 +486,6 @@ const denoFmt: Fig.Subcommand = {
     generators: filepaths({
       matches: /\.(mjs|jsx?|tsx?|jsonc?|md)$/i,
       editFileSuggestions: { priority: 75 },
-      suggestFolders: "always",
     }),
   },
   options: [

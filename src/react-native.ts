@@ -9,7 +9,6 @@ const APPLE_ICON =
 const ANDROID_ICON = "https://www.android.com/static/images/fav/favicon.ico";
 
 const getJsFilesAndFolders = filepaths({
-  suggestFolders: "always",
   extensions: ["js"],
   editFileSuggestions: { icon: JS_ICON },
 });

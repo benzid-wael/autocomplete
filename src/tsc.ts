@@ -721,7 +721,6 @@ const completionSpec: Fig.Spec = {
     name: "tsc script",
     isScript: true,
     generators: filepaths({
-      suggestFolders: "always",
       extensions: ["ts"],
       editFileSuggestions: { priority: 76 },
       editFolderSuggestions: { priority: 70 },

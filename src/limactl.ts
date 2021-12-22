@@ -27,7 +27,6 @@ const instanceNameGenerator = (
 });
 
 const yamlFilepathsGenerator = filepaths({
-  suggestFolders: "always",
   extensions: ["yaml", "yml"],
   editFileSuggestions: { priority: PRIORITY_TOP_THRESHOLD },
 });

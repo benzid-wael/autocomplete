@@ -177,7 +177,6 @@ const completionSpec: Fig.Spec = {
     isScript: true,
     generators: filepaths({
       matches: /.*\.tsx?$/g,
-      suggestFolders: "always",
       editFileSuggestions: { priority: 76 },
     }),
   },

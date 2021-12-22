@@ -9,7 +9,6 @@ const completionSpec: Fig.Spec = {
       description: ".exs file",
       generators: filepaths({
         extensions: ["exs"],
-        suggestFolders: "always",
         editFileSuggestions: { priority: 76 },
       }),
     },

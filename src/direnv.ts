@@ -23,7 +23,6 @@ const envrcFilepathsGenerator = (
 });
 
 const dotenvFilepathsGenerator = filepaths({
-  suggestFolders: "always",
   matches: /\.env(?!rc)/g,
   editFileSuggestions: { priority: PRIORITY_TOP_THRESHOLD },
 });

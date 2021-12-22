@@ -18,7 +18,7 @@ const flutterGenerators: Record<string, Fig.Generator> = {
         }));
     },
   },
-  dartFiles: filepaths({ suggestFolders: "always", extensions: ["dart"] }),
+  dartFiles: filepaths({ extensions: ["dart"] }),
 };
 
 const help = {

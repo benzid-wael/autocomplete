@@ -1,7 +1,6 @@
 import { filepaths } from "./_common/generators";
 
 const generateProjects: Fig.Generator = filepaths({
-  suggestFolders: "always",
   equals: [".sublime-project", ".sublime-workspace"],
 
   editFileSuggestions: { priority: 76 },

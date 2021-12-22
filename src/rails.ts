@@ -576,7 +576,6 @@ const defaultCommands: Fig.Subcommand[] = [
     args: {
       name: "files or directories",
       generators: filepaths({
-        suggestFolders: "always",
         extensions: ["rb"],
         editFileSuggestions: { icon: RB_ICON },
       }),

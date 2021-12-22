@@ -11,8 +11,8 @@ interface FilepathsOptions {
   /**
    * Defines how folders are suggested.
    *
-   * - **Default:** `filter` will treat folders like files, filtering based on the name.
-   * - `always` will always suggest folders.
+   * - **Default:** `always` will always suggest folders.
+   * - `filter` will treat folders like files, filtering based on the name.
    * - `never` will never suggest folders.
    */
   suggestFolders?: "filter" | "always" | "never";
@@ -44,7 +44,7 @@ export function filepaths(options: FilepathsOptions): Fig.Generator {
     includes,
     equals = [],
     matches,
-    suggestFolders = "filter",
+    suggestFolders = "always",
     editFileSuggestions,
     editFolderSuggestions,
   } = options;

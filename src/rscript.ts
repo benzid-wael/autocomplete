@@ -80,7 +80,6 @@ const completionSpec: Fig.Spec = {
       description: "R script to run",
       isScript: true,
       generators: filepaths({
-        suggestFolders: "always",
         extensions: ["R"],
         editFileSuggestions: { priority: 76 },
       }),

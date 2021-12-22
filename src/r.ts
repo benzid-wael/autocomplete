@@ -5,18 +5,15 @@ const compileFiles = filepaths({
 });
 
 const rPackages = filepaths({
-  suggestFolders: "always",
   extensions: ["tar", "tar.gz", "tzr.bz2", "tar.xz", "tgz"],
 });
 
 const RDocGenerator = filepaths({
-  suggestFolders: "always",
   extensions: ["Rd"],
   editFileSuggestions: { priority: 76 },
 });
 
 const RFileGenerator = filepaths({
-  suggestFolders: "always",
   extensions: ["R"],
   editFileSuggestions: { priority: 76 },
 });
